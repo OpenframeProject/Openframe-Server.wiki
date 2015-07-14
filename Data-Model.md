@@ -61,7 +61,18 @@
 
 	},
 	"mirroring_count" : 0,
-	"description" : "The nineties were a great year.",
+	"description" : "The nineties... so good.",
 	"connected" : false
 }
 ```
+
+Channel Document
+```json
+{
+	"owner" : "jonwohl",
+	"name" : "Generative Art",
+	"description" : "A stream of the best generative artwork."
+	"content" : [
+		...
+	]
+}
